@@ -25,7 +25,7 @@
     .brand-mark { position:relative; display:block; width:54px; height:54px; overflow:hidden; flex:none; }
     .brand-mark img { position:absolute; width:109px; height:auto; max-width:none; left:-29px; top:8px; }
     .brand-wordmark { font-family:"Space Grotesk",sans-serif; color:#f4f7fc; font-size:2.3rem; font-weight:700; letter-spacing:-.065em; line-height:1; }
-    .brand-wordmark span { color:var(--blue); font-weight:550; }
+    .brand-dot { display:inline-block; width:.18em; height:.18em; margin-left:.08em; background:var(--blue); transform:translateY(-.03em); }
     .nav-links { display:flex; align-items:center; gap:clamp(1rem,3vw,2.5rem); }
     .nav-links a { color:var(--muted); font-size:.9rem; font-weight:600; text-decoration:none; transition:color .2s; }
     .nav-links a:hover { color:#fff; }
@@ -95,7 +95,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header>
     <div class="wrap nav">
-      <a class="brand" href="#top" aria-label="Wisen home"><span class="brand-mark" aria-hidden="true"><img src="images/pic00.png" alt=""></span><span class="brand-wordmark">wisen<span>.</span></span></a>
+      <a class="brand" href="#top" aria-label="Wisen home"><span class="brand-mark" aria-hidden="true"><img src="images/pic00.png" alt=""></span><span class="brand-wordmark">wisen<span class="brand-dot" aria-hidden="true"></span></span></a>
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#services">Services</a>
         <a href="#approach">Approach</a>
